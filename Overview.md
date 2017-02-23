@@ -2,22 +2,22 @@
 
 # Unix
 - software carpentry lesson 
-- one-liners
+- one-liners  
 # Flux resources
 - Basics
 - Advanced
-- Applications
+- Applications  
 # Mothur tutorial 
 - Miseq SOP
 - Deneflab SOP
 - Duhaimelab SOP
-# Metagenomics
+# Metagenomics  
 - SOP
 - EMIRGE
 - Anvio
-...
-# Github
-- 
+...  
+# Github  
+-   
 # R analysis
 - Software carpentry lesson
 - 
