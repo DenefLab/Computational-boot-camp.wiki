@@ -8,5 +8,5 @@ The flux support at UM is terrific! If you’re having an issue or you want to h
 
 # **RESOURCES**
 * 5 introductory lessons for using FLUX for microbiome analysis: http://deneflab.github.io/flux-tools/
-* need to brush up on working from the command line? Start here
+* need to brush up on working from the command line? [Start here](https://github.com/DenefLab/Computational-boot-camp/wiki/01:-The-Unix-Shell)
 
