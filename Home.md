@@ -1,6 +1,4 @@
-# Welcome to the DuDe labs!  
-
-To get acquainted with common computation techniques that we use in the lab please go through the following tutorials and use these pages a resource for your computing needs.
+# Computation resources for the DuDe labs
 
 ## 01: The Unix Shell
   
