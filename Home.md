@@ -1,6 +1,6 @@
 # Computational resources for getting started in the DuDe Labs
-[Duhaime Lab](https://github.com/DuhaimeLab) Git Organization  
-[Denef Lab](https://github.com/DenefLab) Git Handle
+[Duhaime Lab](https://github.com/DuhaimeLab) GitHub  
+[Denef Lab](https://github.com/DenefLab) GitHub
 
 ## [01: The Unix Shell](https://github.com/DenefLab/Computational-boot-camp/wiki/01:-The-Unix-Shell)
   
