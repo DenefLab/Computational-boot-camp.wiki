@@ -12,6 +12,6 @@
 6. **[Loops:](http://swcarpentry.github.io/shell-novice/05-loop/)** *How can I perform the same actions on many different files?*  
 7. **[Shell Scripts:](http://swcarpentry.github.io/shell-novice/06-script/)** *How can I save and re-use commands?*
 
-### There's also an awesome [unix shell cheat sheet from Fosswire.com](https://files.fosswire.com/2007/08/fwunixref.pdf)
+### Print out this [unix shell cheat sheet from Fosswire.com](https://files.fosswire.com/2007/08/fwunixref.pdf) for your desk (you'll use it more than you think! :)).
 
 ### Learn about the `sed` command [here](http://www.folkstalk.com/2012/01/sed-command-in-unix-examples.html).
