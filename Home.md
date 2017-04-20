@@ -1,6 +1,6 @@
 # Computation resources for the DuDe labs
 
-## 01: The Unix Shell
+## [01: The Unix Shell](https://github.com/DenefLab/Computational-boot-camp/wiki/01:-The-Unix-Shell)
   
 ## 02: Flux resources
 - Basics
