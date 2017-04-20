@@ -4,8 +4,9 @@
   
 ## [02: Working on Flux](https://github.com/DenefLab/Computational-boot-camp/wiki/02:-Working-on-Flux)
 
-## 03: Mothur tutorial 
-- Miseq SOP
+## [03: Mothur tutorial](https://github.com/DenefLab/Computational-boot-camp/wiki/03:-Mothur)
+- Miseq SOP (Schloss Lab)
+- DuDe Lab SOPs
 
 ## R analysis
 - Software carpentry lesson
