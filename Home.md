@@ -8,8 +8,9 @@
 - Miseq SOP (Schloss Lab)
 - DuDe Lab SOPs
 
-## R analysis
-- Software carpentry lesson
+## [04: Analysis in R](https://github.com/DenefLab/Computational-boot-camp/wiki/04:-Analyses-in-R)
+- Software carpentry lessons
+- Swirl lessons (in RStudio)
 
 ## Metagenomics  
 - SOP
