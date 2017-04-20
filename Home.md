@@ -6,8 +6,6 @@
 
 ## 03: Mothur tutorial 
 - Miseq SOP
-- Deneflab SOP
-- Duhaimelab SOP  
 
 ## R analysis
 - Software carpentry lesson
