@@ -1,6 +1,6 @@
 # Introduction to the Unix Shell
 
-### Checkout the amazing [shell lesson from Software Carpentry](http://swcarpentry.github.io/shell-novice/).  
+### Check out the amazing [shell lesson from Software Carpentry](http://swcarpentry.github.io/shell-novice/).  
 
 **It's important to go through lessons 1-5 (6-7 can be done later).  We suggest that you do the lessons in the following order:**
 
@@ -12,6 +12,6 @@
 6. **[Loops:](http://swcarpentry.github.io/shell-novice/05-loop/)** *How can I perform the same actions on many different files?*  
 7. **[Shell Scripts:](http://swcarpentry.github.io/shell-novice/06-script/)** *How can I save and re-use commands?*
 
-### Print out this [unix shell cheat sheet from Fosswire.com](https://files.fosswire.com/2007/08/fwunixref.pdf) for your desk (you'll use it more than you think! :)).
+### Print a copy of this [unix shell cheat sheet from Fosswire.com](https://files.fosswire.com/2007/08/fwunixref.pdf) for your desk (you'll use it more than you think! :)).
 
 ### Learn about the `sed` command [here](http://www.folkstalk.com/2012/01/sed-command-in-unix-examples.html).
