@@ -1,30 +1,30 @@
+# Welcome to the DuDe labs!  
 
+To get acquainted with common computation techniques that we use in the lab please go through the following tutorials and use these pages a resource for your computing needs.
 
-# Unix
-- software carpentry lesson 
-- one-liners  
+## 01: The Unix Shell
   
-# Flux resources
+## 02: Flux resources
 - Basics
 - Advanced
 - Applications  
 
-# Mothur tutorial 
+## 03: Mothur tutorial 
 - Miseq SOP
 - Deneflab SOP
 - Duhaimelab SOP  
 
-# Metagenomics  
+## Metagenomics  
 - SOP
 - EMIRGE
 - Anvio
 ...  
 
-# Github  
+## Github  
 -  
  
-# R analysis
+## R analysis
 - Software carpentry lesson
   
-# Reporting results
+## Reporting results
 
