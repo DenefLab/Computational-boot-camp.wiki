@@ -6,7 +6,7 @@
   
 ## [02: Working on Flux](https://github.com/DenefLab/Computational-boot-camp/wiki/02:-Working-on-Flux)
 
-## [03: Mothur tutorials](https://github.com/DenefLab/Computational-boot-camp/wiki/03:-Mothur)
+## [03: Mothur tutorials](https://github.com/DenefLab/Computational-boot-camp/wiki/03:-Mothur-tutorials)
 - Miseq SOP (Schloss Lab)
 - DuDe Lab SOPs
 
